@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3 uid="uid://dqwb340dydjac"]
+
+[ext_resource type="Texture2D" uid="uid://dcu4bpehlqqgm" path="res://assets/background/DarkForest/DarkForest_Background.png" id="1_5vsr6"]
+[ext_resource type="Texture2D" uid="uid://dfsr77e7g5n4b" path="res://assets/background/DarkForest/DarkForest_Middleground.png" id="2_w68nc"]
+[ext_resource type="Texture2D" uid="uid://dber0duvk8i68" path="res://assets/background/DarkForest/DarkForest_Shadow.png" id="3_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://cil4u2axn2qf4" path="res://assets/background/DarkForest/DarkForest_Foreground.png" id="4_r6ch1"]
+
+[node name="bg" type="Node2D"]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+visible = false
+scroll_scale = Vector2(0.6, 0.6)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D"]
+position = Vector2(161, 91)
+texture = ExtResource("1_5vsr6")
+
+[node name="Parallax2D3" type="Parallax2D" parent="."]
+visible = false
+scroll_scale = Vector2(0.7, 0.7)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D3"]
+position = Vector2(161, 91)
+texture = ExtResource("2_w68nc")
+
+[node name="Parallax2D4" type="Parallax2D" parent="."]
+visible = false
+scroll_scale = Vector2(0.8, 0.8)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D4"]
+modulate = Color(0.91881675, 0.91881675, 0.9188166, 0.48235294)
+position = Vector2(161, 91)
+texture = ExtResource("3_bf1jy")
+
+[node name="Parallax2D2" type="Parallax2D" parent="."]
+visible = false
+scroll_scale = Vector2(0.9, 0.9)
+repeat_size = Vector2(320, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2"]
+position = Vector2(161, 91)
+texture = ExtResource("4_r6ch1")

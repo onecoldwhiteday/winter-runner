@@ -1,0 +1,45 @@
+[gd_scene load_steps=8 format=3 uid="uid://b6bcy5xbaigba"]
+
+[ext_resource type="Script" uid="uid://da1gtkg8j0tl8" path="res://scripts/world.gd" id="1_qfnet"]
+[ext_resource type="PackedScene" uid="uid://450rnh6wdl22" path="res://objects/fox.tscn" id="2_4wyf3"]
+[ext_resource type="PackedScene" uid="uid://dqwb340dydjac" path="res://scenes/bg.tscn" id="2_71j4m"]
+[ext_resource type="PackedScene" uid="uid://bvvqpt51cihjn" path="res://scenes/hud.tscn" id="5_i7141"]
+[ext_resource type="PackedScene" uid="uid://chtiq0n42rnk7" path="res://scenes/ground.tscn" id="5_qfnet"]
+[ext_resource type="PackedScene" uid="uid://dnxp6gvcan8ut" path="res://scenes/GameOver.tscn" id="8_4mrxx"]
+
+[sub_resource type="Gradient" id="Gradient_k0juu"]
+offsets = PackedFloat32Array(0.40068492, 0.69863015)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.2)
+
+[node name="world" type="Node2D"]
+script = ExtResource("1_qfnet")
+
+[node name="bg" parent="." instance=ExtResource("2_71j4m")]
+position = Vector2(-1, -1)
+
+[node name="ground" parent="." instance=ExtResource("5_qfnet")]
+position = Vector2(321, 180)
+
+[node name="fox" parent="." instance=ExtResource("2_4wyf3")]
+z_index = 1
+position = Vector2(69, 138)
+
+[node name="snow" type="CPUParticles2D" parent="."]
+position = Vector2(321, -36)
+amount = 200
+lifetime = 10.0
+preprocess = 30.0
+emission_shape = 3
+emission_rect_extents = Vector2(320, 1)
+spread = 17.16
+gravity = Vector2(-45, 98)
+scale_amount_max = 2.0
+color_ramp = SubResource("Gradient_k0juu")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(161, 91)
+
+[node name="hud" parent="." instance=ExtResource("5_i7141")]
+
+[node name="GameOver" parent="." instance=ExtResource("8_4mrxx")]
+visible = false

@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctarfq6c85aaw"]
+
+[ext_resource type="Texture2D" uid="uid://ihwvv1wlb7ue" path="res://assets/art/icicle.png" id="1_ng8ut"]
+
+[node name="ice_rock" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ng8ut")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(2, -16, -1, -16, -3, -8, -7, 16, 10, 16, 4, -12)

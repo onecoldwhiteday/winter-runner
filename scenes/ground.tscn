@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://chtiq0n42rnk7"]
+
+[ext_resource type="Texture2D" uid="uid://dw2mp3psqyl8t" path="res://assets/art/ground.png" id="1_pybca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pybca"]
+size = Vector2(642, 65)
+
+[node name="ground" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_pybca")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_pybca")
